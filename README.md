@@ -6,7 +6,7 @@ A Dynamo tool for Autodesk Civil 3D that edits the superelevation of an alignmen
 
 > **Status: prototype (v0.1.0).** Tested with simulated Civil 3D objects. Validation in a live drawing is the next step.
 
-[Connect on LinkedIn](https://www.linkedin.com/in/filipe-b-6b13359a/) · [See my road design toolkit](https://github.com/TheVoidDweller/road-geometric-design-tool)
+[Connect on LinkedIn](https://www.linkedin.com/in/filipe-b-6b13359a/) · [See my road design toolkit](https://github.com/filipeberbert/road-geometric-design-tool)
 
 ![Editor window: critical station table above, superelevation diagram below, with spirals in yellow and circular curves in blue](assets/editor.png)
 
@@ -108,7 +108,7 @@ These are possible next steps, not commitments:
 
 I am a Brazilian civil engineer with experience in road geometric design and infrastructure projects. I build tools that reduce repetitive engineering tasks, and I am interested in opportunities in road design, digital engineering and automation, including international roles and relocation.
 
-[LinkedIn](https://www.linkedin.com/in/filipe-b-6b13359a/) · [GitHub](https://github.com/TheVoidDweller)
+[LinkedIn](https://www.linkedin.com/in/filipe-b-6b13359a/) · [GitHub](https://github.com/filipeberbert)
 
 ## Feedback
 
